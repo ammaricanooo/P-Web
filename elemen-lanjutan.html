@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman HTML Lanjutan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+    <div class="max-w-5xl mx-auto p-6 space-y-10">
+
+        <!-- Formulir -->
+        <section class="bg-white p-6 rounded shadow">
+            <h2 class="text-xl font-semibold mb-4">Formulir Kontak</h2>
+            <form class="space-y-4">
+                <div>
+                    <label class="block text-sm font-medium mb-1">Nama</label>
+                    <input type="text" class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Masukkan nama Anda">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-1">Email</label>
+                    <input type="email" class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="nama@email.com">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium mb-1">Pesan</label>
+                    <textarea class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" rows="4" placeholder="Tulis pesan Anda di sini"></textarea>
+                </div>
+                <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Kirim</button>
+            </form>
+        </section>
+
+        <!-- Tabel -->
+        <section class="bg-white p-6 rounded shadow">
+            <h2 class="text-xl font-semibold mb-4">Data Siswa</h2>
+            <div class="overflow-x-auto">
+                <table class="min-w-full table-auto border-collapse border border-gray-200">
+                    <thead class="bg-gray-100">
+                        <tr>
+                            <th class="border border-gray-200 px-4 py-2 text-left">Nama</th>
+                            <th class="border border-gray-200 px-4 py-2 text-left">Kelas</th>
+                            <th class="border border-gray-200 px-4 py-2 text-left">Nilai</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="hover:bg-gray-50">
+                            <td class="border border-gray-200 px-4 py-2">Ammar</td>
+                            <td class="border border-gray-200 px-4 py-2">XII RPL</td>
+                            <td class="border border-gray-200 px-4 py-2">85</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="border border-gray-200 px-4 py-2">Andre</td>
+                            <td class="border border-gray-200 px-4 py-2">XII RPL</td>
+                            <td class="border border-gray-200 px-4 py-2">90</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="border border-gray-200 px-4 py-2">Farhan</td>
+                            <td class="border border-gray-200 px-4 py-2">XII RPL</td>
+                            <td class="border border-gray-200 px-4 py-2">86</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="border border-gray-200 px-4 py-2">Nadia</td>
+                            <td class="border border-gray-200 px-4 py-2">XII MM 1</td>
+                            <td class="border border-gray-200 px-4 py-2">82</td>
+                        </tr>
+                        <tr class="hover:bg-gray-50">
+                            <td class="border border-gray-200 px-4 py-2">Viera</td>
+                            <td class="border border-gray-200 px-4 py-2">XII MM</td>
+                            <td class="border border-gray-200 px-4 py-2">88</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Video -->
+        <section class="bg-white p-6 rounded shadow">
+            <h2 class="text-xl font-semibold mb-4">Video siswa</h2>
+            <video controls class="w-full rounded">
+                <source src="vid.mp4" type="video/mp4">
+                Browser Anda tidak mendukung pemutaran video.
+            </video>
+        </section>
+
+        <!-- Audio -->
+        <section class="bg-white p-6 rounded shadow">
+            <h2 class="text-xl font-semibold mb-4">Audio Favorite</h2>
+            <audio controls class="w-full">
+                <source src="kewer.mp3" type="audio/mpeg">
+                Browser Anda tidak mendukung pemutaran audio.
+            </audio>
+        </section>
+
+        <!-- Iframe -->
+        <section class="bg-white p-6 rounded shadow">
+            <h2 class="text-xl font-semibold mb-4">Peta Lokasi</h2>
+            <div class="aspect-w-16 aspect-h-9">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3592.551269251277!2d106.7769776714145!3d-6.597492912478331!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69c5ea815e50b7%3A0x328cd4976023307b!2sSMK%20Bina%20Informatika!5e0!3m2!1sid!2sid!4v1754356059838!5m2!1sid!2sid" width="260" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+<p class="text-center">Copyright ©2025 Ammar XII RPL SMK BINA INFORMATIKA</p>
+    </div>
+</body>
+</html>
